@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Assignment 1</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="a1.css">
+    </head>
+     <body>
+        <main>
+            colspan - specifies the number of columns
+            rowspan - specifies the number of rows
+            <table >
+                <tr>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>6</td>
+                    <td>7</td>
+                    <td>8</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>10</td>
+                    <td>11</td>
+                    <td>12</td>
+                </tr>
+            </table>
+
+        <!-- <table>
+                <tr>
+                    <td  colspan="2">1</td>
+                    <td  colspan="2">2</td>
+
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>4</td>
+                    <td>5</td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>8</td>
+                    <td>9</td>
+                    <td>10</td>
+                </tr>
+            </table> -->
+
+
+            <table>
+                <tr>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td>4</td>
+
+                </tr>
+                <tr>
+                    <td colspan="2">5</td>
+                    <td>6</td>
+                    <td>7</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>9</td>
+                    <td colspan="2">10</td>
+                </tr>
+            </table>
+
+            <table>
+                <tr>
+                    <td colspan="2" rowspan="2">1</td>
+                    <td>2</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>7</td>
+                    <td colspan="2">8</td>
+                </tr>
+            </table>
+
+            <!-- gets inputs from the form then send it to the url of home.html -->
+            <form method="GET" action="home.html" name="contact">
+                <fieldset>
+                    <input type="text" name="fname"/>
+                    <input type="password"/>
+                    <input type="checkbox"/>
+                    <input type="tel"/>
+
+                    <!-- Radio Buttons -->
+                    <label for="html">HTML</label>
+                    <input type="radio" id="html" name="fav_language" value="HTML">
+
+                    <label for="css">CSS</label>
+                    <input type="radio" id="css" name="fav_language" value="CSS">
+
+                    <label for="javascript">JavaScript</label>
+                    <input type="radio" id="javascript" name="fav_language" value="JavaScript">
+                    
+                    <!-- Select From List -->
+                    <label for="car-select">Choose a car:</label>
+                    <select name="cars" id="car-select">
+                        <option value="volvo">Volvo</option>
+                        <option value="saab">Saab</option>
+                        <option value="mercedes">Mercedes</option>
+                        <option value="audi">Audi</option>
+                    </select>
+
+                    <label for="car-select">Submit</label>
+                    <input type="submit"/>
+                </fieldset>
+            </form>
+            
+        </main>
+
+     </body>
+</html>

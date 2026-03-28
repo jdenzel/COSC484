@@ -1,0 +1,60 @@
+h1 {
+    color: #FFBB00;
+}
+
+fieldset {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    margin: 0;
+    border: 1px solid gray;
+}
+
+table {
+    border-collapse: collapse;
+    background-color: #808080;
+    text-align: center;
+    width: 75%;
+}
+
+td, table {
+    border: 1px solid black;
+}
+
+td {
+    padding: 5px;
+}
+
+th {
+    font-weight: bold;
+}
+
+ul {
+    padding-left: 20px;
+    list-style-type: square
+}
+
+a:hover {
+    color: #FFBB00;
+}
+
+.menu {
+    border: 1px solid gray;
+    padding: 10px;
+}
+
+.form-item {
+    display: block;
+    padding: 10px 10px;
+}
+
+.invalid {
+    color: red;
+    display: none;
+}
+
+
+.completed {
+    color: black;
+}
+

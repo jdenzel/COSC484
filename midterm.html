@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>'
+        <meta charset="utf">
+        <link rel="stylesheet" href="styles.css"l>
+    </head>
+    <body>
+        <h1>Hello</h1>
+        <table>
+            <tr>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td colspan="2">5</td>
+                <td>6</td>
+                <td>7</td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>9</td>
+                <td colspan="2">10</td> 
+            </tr>
+            <tr>
+                <td rowspan="2" colspan="2">11</td>
+                <td colspan="2">12</td> 
+            </tr>
+            <tr>
+                <td colspan="2">13</td> 
+            </tr>
+        </table>
+        <form method="GET" action="completed-page.html">
+            <fieldset>
+                <label>first name</label>
+                <input id="name" type="text" name="fname">
+
+                <label>password</label>
+                <input id="password" type="password" name="password">
+
+                <label>verify password</label>
+                <input id="verify-password" type="password" name="verify-password">
+
+                <label>subscribe</label>
+                <input id="subscribe" type="checkbox" name="subscribe">
+
+                <button type="submit" onClick="validate()" name="subscription">SUBMIT</button>
+            </fieldset>
+        </form>
+        <script type="text/javascript">
+            let name = document.getElementById("name");
+            let password = document.getElementById("password");
+            let verifyPassword = document.getElementById("verify-password");
+            let subscrube = document.getElementById("subscribe");
+
+            function validate(event) {
+                if(name.value.length < 6) {
+                    alert("name must be at least 6 characters long")
+                    event.preventDefault();
+                } else if(Password !== verifyPassword) {
+                    alert("passwords do not match!")
+                    event.preventDefault();
+                }
+            }
+
+        </script>
+
+        <a href="mailto:jmabila2@students.towson.edu?subject=Hello%20World">jmabila2@students.towson.edu</a>
+    </body>
+</html>

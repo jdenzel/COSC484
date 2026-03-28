@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>TUEats</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="tueats.css">
+    </head>
+     <body>
+        <main>
+            <h1 class="completed">Hello: </h1>
+            <ul>
+                <li><h2 id="usernameCompleted"></h2></li>
+                <li><h2 id="emailCompleted"></h2></li>
+                <li><h2 id="passwordCompleted"></h2></li>
+                <li><h2 id="passwordVerificationCompleted"></h2></li>
+                <li><h2 id="newsletterCompleted"></h2></li>
+                <li id="refcodeList" class="invalid completed"><h2 id="refcodeCompleted" ></h2></li>
+            </ul>
+        </main>
+     </body>
+</html>
+<script>
+    let params = new URLSearchParams(window.location.search);
+    let email = params.get("email");
+    let username = params.get("username");
+    let refcode = params.get("referral-code");
+    let password = (params.get("password"));
+    let passwordVerification = (params.get("verify-password"));
+    let checkbox = "false";
+
+    if(params.has('newsletter')) {
+        checkbox = "true";
+    }
+
+    if(refcode) {
+        refcodeList.style.display = "list-item";
+    }
+
+    document.getElementById("usernameCompleted").textContent = "Username: " + username;
+    document.getElementById("emailCompleted").textContent = "Email: " + email;
+    document.getElementById("refcodeCompleted").textContent = "Referral Code: " + refcode + " (Free Meal)";
+    document.getElementById("passwordCompleted").textContent = "Password: " + password;
+    document.getElementById("passwordVerificationCompleted").textContent = "Password Verification: " + passwordVerification;
+    document.getElementById("newsletterCompleted").textContent = "Newsletter: " + checkbox;
+</script>
