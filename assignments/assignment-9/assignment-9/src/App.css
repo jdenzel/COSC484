@@ -1,0 +1,78 @@
+a {
+    text-decoration: none;
+}
+
+p, h3 {
+    margin: 0;
+}
+
+.article a {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    color: inherit;
+    gap: 15px;
+
+}
+
+.article-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+    
+}
+
+.article {
+    display: flex;
+    flex-direction: row;
+    border: 1px solid rgb(0, 0, 0, 0.4);
+    border-radius: 10px;
+    padding: 10px;
+    width: 600px; 
+    box-shadow: 8px 4px 14px 0px #00000033;
+}
+
+.thumbnail {
+    height: 200px;
+    width: auto;
+}
+
+.article-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.article-footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.author-info {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+
+.author-info img {
+    height: 50px;
+    width: auto;
+    clip-path: circle(40%);
+
+}
+
+.chat-info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+
+.chat-svg {
+    height: 30px;
+    width: 30px
+}

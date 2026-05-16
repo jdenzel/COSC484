@@ -1,0 +1,1 @@
+--save-dev          Only saves the package as a dev dependency. (this dependency only works in developer environment)
